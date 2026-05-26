@@ -1,0 +1,16 @@
+GetProgressReportRemindermailBody
+
+
+  int nextYear = DateTime.Now.Year + 1;
+ 
+  body = body.Replace("{CurrentYear}", nextYear.ToString());
+  body = body.Replace("{NextYear}", nextYear.ToString());
+  
+  
+  
+                          if (FullTitle != string.Empty && EmailAddress != string.Empty)
+                        {
+                            lstResults.Add(new ApplicationApproversViewModel { EmailAddress = EmailAddress, FullTittle = FullTitle });
+                        }
+						
+						 List<ApplicationApproversViewModel> lstResults = new List<ApplicationApproversViewModel>();
